@@ -1,4 +1,4 @@
-# Supervisor Report — 2026-12-25 04:47
+# Supervisor Report — 2026-12-25 11:56
 
 **Errors:** 0 | **Warnings:** 0 | **Info:** 34
 
@@ -11,11 +11,8 @@
 - 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/architecture.md)
 - 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/architecture.md)
 - 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/architecture.md)
-- 🔵 Entry older than 14 days (258d ago) — consider archiving (wiki/llm_integration.md)
 - 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/benchmark_history.md)
-- 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/errors/general.md)
-- 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/errors/general.md)
-- 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/errors/general.md)
+- 🔵 Entry older than 14 days (258d ago) — consider archiving (wiki/llm_integration.md)
 - 🔵 Entry older than 14 days (258d ago) — consider archiving (wiki/skills/few_shot_prompting.md)
 - 🔵 Entry older than 14 days (258d ago) — consider archiving (wiki/skills/general.md)
 - 🔵 Entry older than 14 days (258d ago) — consider archiving (wiki/skills/general.md)
@@ -38,3 +35,6 @@
 - 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/skills/general.md)
 - 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/skills/general.md)
 - 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/skills/general.md)
+- 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/errors/general.md)
+- 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/errors/general.md)
+- 🔵 Entry older than 14 days (256d ago) — consider archiving (wiki/errors/general.md)
